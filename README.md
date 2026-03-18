@@ -145,5 +145,5 @@ This project is open source. Use at your own risk.
 ---
 
 <p align="center">
-  <sub>Built by NOVE Dev for the Solana community</sub>
+  <sub>Built by NOVA Dev for the Solana community</sub>
 </p>
